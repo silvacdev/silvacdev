@@ -1,46 +1,90 @@
 
-# Olá, eu sou João Vitor! 👋
+<div align="center">
 
-### Desenvolvedor em formação | ADS | Python & Automação
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:007BFF&height=200&section=header&text=SILVAC.DEV&fontSize=45&fontColor=FFFFFF&animation=fadeIn"/>
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, de Manaus, Amazonas.
+# João Vitor Silva Carvalho
 
-Tenho interesse em desenvolvimento de software, automação de processos e criação de soluções digitais para empresas.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=400&lines=Software+Development;Python+%26+Automation;Systems+Development;Welcome+to+my+portfolio!" width="100%"/>
 
-## 🚀 Tecnologias e áreas de estudo
+📍 Manaus, Amazonas - Brasil
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge)
+![Status](https://img.shields.io/badge/Disponível_para-Oportunidades-2ea44f?style=for-the-badge)
 
-## 💻 Projetos
-
-| Projeto | Status |
-|---|---|
-| Sentinela Urbana - IoT | Acadêmico |
-| Automação em Python | Planejado |
-| Sistema de estoque | Planejado |
-| API REST | Planejado |
-| Imperial Barber Club | Demonstração |
-| Portfólio profissional | Planejado |
-
-## 🎓 Formação
-
-- Análise e Desenvolvimento de Sistemas
-- Conclusão prevista: julho de 2028
-- Inglês: iniciante
-
-## 🎯 Objetivos profissionais
-
-Busco oportunidades para aplicar meus conhecimentos, desenvolver soluções reais e evoluir como profissional de tecnologia.
-
-## 📫 Contato
-
-[Meu GitHub](https://github.com/silvacdev)
+</div>
 
 ---
-Transformando ideias em soluções digitais.
+
+## 👨‍💻 Sobre mim
+
+Estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia, programação e inovação.
+
+Busco desenvolver soluções digitais que resolvam problemas reais, utilizando programação e automação.
+
+- 🎓 ADS — Conclusão em julho de 2028
+- 🐍 Python e automação
+- ☕ Conhecimentos iniciais em Java
+- 🌎 Inglês iniciante
+- 💼 Em busca de oportunidades profissionais
+
+---
+
+## ⚡ Tecnologias e estudos
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode&perline=5"/>
+
+</div>
+
+---
+
+## 🚀 Projetos
+
+### 🛡️ Sentinela Urbana
+Projeto acadêmico de Internet das Coisas aplicado à segurança e ao monitoramento de áreas públicas.
+
+### 🤖 Python Automation
+Projeto planejado de automação de tarefas e processos.
+
+### 📦 Stock Management
+Projeto planejado de gerenciamento de estoque.
+
+### 💈 Imperial Barber Club
+Modelo demonstrativo de website comercial para barbearias.
+
+### 🌐 API REST
+Projeto planejado de desenvolvimento back-end.
+
+---
+
+## 📊 GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=silvacdev&show_icons=true&theme=tokyonight&hide_border=true" width="100%"/>
+
+<img src="https://streak-stats.demolab.com?user=silvacdev&theme=tokyonight&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🤝 Conecte-se comigo
+
+<div align="center">
+
+<a href="https://github.com/silvacdev">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=silvacdev&color=007BFF&style=for-the-badge&label=VISITANTES"/>
+
+**Transformando ideias em soluções digitais.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:007BFF&height=120&section=footer"/>
+
+</div>
+
